@@ -1,0 +1,42 @@
+.container {
+  position: relative;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  min-height: 200px;
+}
+
+.container :global(.codex-editor) {
+  font-size: 15px;
+  line-height: 1.65;
+  color: #1f2937;
+}
+
+.container :global(.ce-block__content) {
+  max-width: 100%;
+}
+
+.container :global(.ce-toolbar__content) {
+  max-width: 100%;
+}
+
+.readOnly {
+  opacity: 0.7;
+}
+
+.placeholder {
+  padding: 8px 0;
+  color: #9ca3af;
+  font-style: italic;
+  animation: pulse 1.4s ease-in-out infinite;
+  user-select: none;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
